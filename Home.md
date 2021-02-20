@@ -1,5 +1,6 @@
 **Welcome to the Universe-Modpack wiki!**
 
+[Google Drive Documentation](https://drive.google.com/drive/folders/1IOvzxhh7fMREcYat574aktphvrYNjUoX?usp=sharing)
 
 Workflow vorschlag:
 
