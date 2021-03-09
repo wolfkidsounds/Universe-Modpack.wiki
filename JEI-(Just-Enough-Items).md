@@ -1,5 +1,3 @@
-# **Just Enough Items**
-
 JEI zeigt dir Items und Rezepte.
 *Das Ding mit den vielen Blöcken auf der rechten Seite!*
 
