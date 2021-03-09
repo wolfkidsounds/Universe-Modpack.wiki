@@ -5,6 +5,7 @@
 - Mobs
 - Galacticraft
 - JEI (Just Enough Items)
+- Beastiary
 
 ---
 
