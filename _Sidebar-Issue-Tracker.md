@@ -1,8 +1,6 @@
-**INFORMATION**
-
-***
-
-**Game Mechanics**
+# **INFORMATION**
+---
+## **Game Mechanics**
 - [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
 - Antique Atlas
 - Akashic Tome
@@ -11,6 +9,6 @@
 
 ---
 
-**Issues**
+## **Issues**
 - Issue Tracker
 - Discord
