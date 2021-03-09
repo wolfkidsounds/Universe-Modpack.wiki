@@ -11,6 +11,6 @@
 - [Akashic Tome (WIKI, Manuals)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Akashic-Tome)
 - Beastiary (Mob Wiki)
 - [Bounty Board (Quests)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Bounty-Board)
-- Avatar (Bending)
+- [Avatar Bending](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Avatar-Bending)
 - Galacticraft (Weltraum)
 
