@@ -1,6 +1,6 @@
 Das "Akashic Tome" kann mit Dokumentationsbüchern kombiniert werden.
 
-*Um ein Buch hinzuzufügen, kombinieren Sie sie einfach in der Crafting-Tabelle.*
+*Um ein Buch hinzuzufügen, kombinieren die beiden Bücher im Crafting-Tabelle.*
 
 ---
 
