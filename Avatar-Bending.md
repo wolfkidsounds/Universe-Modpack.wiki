@@ -17,6 +17,8 @@ Mit der Avatar Bending Mod könnt ihr die vier Elemente bändigen wie ihr es vie
 Am Anfang bekommt ihr drei Universal Bending Scrolls, die ihr verwenden könnt, um euer Element - Luft, Wasser, Erde, Feuer - zu wählen. Wählt weise, denn ihr seid nur dieses eine Element mit seinen Unterkategorien imstande zu bändigen! (Zu den Unterkategorien komme ich später)
 Um dies zu tun, öffnet ihr das Unlock-Menu standardgemäß mit "ö". Legt die Schriftrollen in die drei Slots und die Symbole der Elemente werden sich offenbaren :)
 
+---
+
 
 ## 2 - Bending Mechaniken
 
@@ -41,7 +43,7 @@ Erde - Sandbändigen
 
 Wasser - Eisbändigen
 
-
+---
 
 ## 3 - Schriftrollen
 
