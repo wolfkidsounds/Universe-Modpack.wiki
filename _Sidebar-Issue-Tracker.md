@@ -10,7 +10,7 @@
 - JEI (Just Enough Items)
 - Akashic Tome (Manuals, WIKI)
 - Beastiary (Mob Wiki)
-- Bounty Board (Quests)
+- [Bounty Board (Quests)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Bounty-Board)
 - Avatar (Bending)
 - Galacticraft (Weltraum)
 
