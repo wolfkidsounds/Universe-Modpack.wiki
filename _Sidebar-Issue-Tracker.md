@@ -1,6 +1,6 @@
 ## **Issues**
-- Issue Tracker
-- Discord
+- Einen Bug melden
+- Ein Feature vorschlagen
 
 ---
 
