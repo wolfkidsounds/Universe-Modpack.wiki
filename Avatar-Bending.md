@@ -3,12 +3,12 @@ Mit der Avatar Bending Mod könnt ihr die vier Elemente bändigen wie ihr es vie
 *(Schaut die Serie! Jetzt! 😡)*
 
 # Gliederung
-1. - Element Unlocken
-2. - Bending Mechaniken
-2.1 - Techniken
-2.2 - Chi, Performance, Power Rating (die HUD)
-2.3 - Unterkategorien
-3. - Erhalten von Schriftrollen
+1. Element Unlocken
+2. Bending Mechaniken
+2. 1. Techniken
+2. 2. Chi, Performance, Power Rating (die HUD)
+2. 3. Unterkategorien
+3. Erhalten von Schriftrollen
 
 ---
 
