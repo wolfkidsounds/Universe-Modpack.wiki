@@ -23,6 +23,7 @@ Um dies zu tun, öffnet ihr das Unlock-Menu standardgemäß mit "ö". Legt die S
 
 
 2 - Bending Mechaniken
+
 2.1 - Techniken
 Habt ihr euer Element gewählt, so könnt ihr erneut mit "ö" euer Techniken-Menu öffnen. Klickt mit linker Maustaste auf eines der großen Symbole, um eine Beschreibung und euren Fortschritt in dieser Technik einzusehen. Für die meisten Techniken werdet ihr erstmal eine Universal Scroll oder eine Scroll euren Elements zum freischalten benötigen. Habt ihr die ausgewählte Technik bereits freigeschaltet, seht ihr euren Fortschritt. Hovert mit der Maus über den Level-Symbolen, um ein Infofeld zu erhalten, welches die einzelnen Verbesserungen pro Aufstieg erklärt. Für jedes der vier Level werdet ihr eine weitere Schriftrolle zum Freischalten brauchen. Zwischen den Level müsst ihr zunächst die Technik oft genug eingesetzt oder Schaden gemacht haben, den Fortschritt davon verrät euch der rote Balken zwischen den Level-Symbolen. Wichtig ist, dass ihr eure Techniken auf Hotkeys binded! Einfach im Tab der entsprechenden Technik ins Leere klicken und eine Taste drücken. Mit dieser Taste setzt ihr eure Fähigkeit im Spiel ein. Diese Binds erstellt ihr pro Session, d.h. beim nächsten Start des Spiels müsst ihr die Tasten neu zuweisen bzw wenn ihr im Einzelspieler bereits Tasten zugewiesen habt und danach auf den Server connected, sind diese bereits entsprechend belegt!
 
