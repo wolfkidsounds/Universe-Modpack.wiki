@@ -6,6 +6,7 @@
 - Akashic Tome
 - Mobs
 - Galacticraft
+- JEI (Just Enough Items)
 
 ---
 
