@@ -1,3 +1,9 @@
+## **Issues**
+- Issue Tracker
+- Discord
+
+---
+
 ## **Game Mechanics**
 - [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
 - Antique Atlas (Karte)
@@ -8,8 +14,3 @@
 - Galacticraft (Weltraum)
 - Beastiary (Mobs)
 
----
-
-## **Issues**
-- Issue Tracker
-- Discord
