@@ -1,3 +1,3 @@
-**Welcome to the Universe Modpack wiki!**
+# **Welcome to the Universe Modpack wiki!**
 
-This wiki provides you information about the development, bugs & issues as well as game mechanics.
+Dieses Wiki erklärt dir, wie du mit github umgehst und wie die spielmechaniken funktionieren.
