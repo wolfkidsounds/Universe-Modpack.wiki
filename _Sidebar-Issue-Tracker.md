@@ -8,7 +8,7 @@
 - [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
 - [Antique Atlas (Minimap)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Antique-Atlas-(Karte-Minimap))
 - [JEI (Just Enough Items)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/JEI-(Just-Enough-Items))
-- Akashic Tome (Manuals, WIKI)
+- [Akashic Tome (WIKI, Manuals)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Akashic-Tome)
 - Beastiary (Mob Wiki)
 - [Bounty Board (Quests)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Bounty-Board)
 - Avatar (Bending)
