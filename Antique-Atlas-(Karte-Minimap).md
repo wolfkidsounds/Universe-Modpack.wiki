@@ -21,7 +21,9 @@ Mit *Rechte Maustaste* lässt sich die Großansicht öffnen, in der sich auch We
 
 ![Big Map](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/0228ae59d4fa064125152c3937f63f881fe04963/documentation/images/antique_atlas_3.png)
 
-Wichtig! Der Atlas ist ein tatsächliches, eigenständiges Item und kann auch verloren werden. Wenn ihr mit eurem Atlas sterbt und zuhause einen neuen craftet, dann ist dieser leer und muss neu gezeichnet werden. Daher ist es wichtig, dass ihr regelmäßig Ersatzkopien eures Atlasses erstellt. Craftet dafür einen neuen Atlas (aktiviert oder nicht spielt keine rolle) und werft ihn im Handwerk irgendwie mit eurem aktuellen Atlas zusammen. Beide Atlanten ergänzen sich nun gegenseitig und sind auf dem neusten Stand :).
+---
+
+**Wichtig!** Der Atlas ist ein tatsächliches, eigenständiges Item und kann auch verloren werden. Wenn ihr mit eurem Atlas sterbt und zuhause einen neuen craftet, dann ist dieser leer und muss neu gezeichnet werden. Daher ist es wichtig, dass ihr regelmäßig Ersatzkopien eures Atlasses erstellt. Craftet dafür einen neuen Atlas (aktiviert oder nicht spielt keine rolle) und werft ihn im Handwerk irgendwie mit eurem aktuellen Atlas zusammen. Beide Atlanten ergänzen sich nun gegenseitig und sind auf dem neusten Stand :).
 
 
 
