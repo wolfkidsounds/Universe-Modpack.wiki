@@ -24,6 +24,23 @@ JEI zeigt dir Items und Rezepte.
 
 ---
 
+## Just Enough Resources
+
+### Block & Mob Drops anzeigen lassen
+
+![Mob Drops anzeigen](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/jei_jer_1.png)
+
+*JEI kann außerdem auch Mob Drops, Block Drops und andere "Drops" anzeigen. Das funktioniert genau so wie bei einem Rezept.*
+
+
+### Ore Spawn Rate
+
+![Just Enough Resources](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/jei_jer.png)
+
+*JEI kann dir außerdem die Spawn Rate & Spawn Dimension eines bestimmten "ores" anzeigen. Das funktioniert genau wie bei einem Rezept.*
+
+---
+
 ## **Search**
 
 Im unteren bereich findest du die "Suchleiste", damit kannst du auf verschiedene Arten nach Items & Blöcken suchen.
@@ -60,18 +77,3 @@ Im unteren bereich findest du die "Suchleiste", damit kannst du auf verschiedene
 *Benutze das "#" Symbol um nach einem Tooltip zu suchen. Im Beispiel ```#smell``` werden alle Blöcke & Items aufgelistet, die im Tooltip "smell" stehen haben.*
 
 ---
-
-## Just Enough Resources
-
-### Block & Mob Drops anzeigen lassen
-
-![Mob Drops anzeigen](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/jei_jer_1.png)
-
-*JEI kann außerdem auch Mob Drops, Block Drops und andere "Drops" anzeigen. Das funktioniert genau so wie bei einem Rezept.*
-
-
-### Ore Spawn Rate
-
-![Just Enough Resources](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/jei_jer.png)
-
-*JEI kann dir außerdem die Spawn Rate & Spawn Dimension eines bestimmten "ores" anzeigen. Das funktioniert genau wie bei einem Rezept.*
