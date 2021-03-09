@@ -1,2 +1,5 @@
 Am Bounty Board werden euch die aktuellen Zufalls-Quests angezeigt. Jedes generiert dabei unabhängig seine eigenen Quests. Um einen Auftrag anzunehmen, müsst ihr den Zettel mitnehmen und die entsprechende Aufgabe erfüllen. Beachtet dabei das Zeitlimit! (das Zeitlimit läuft übrigens bereits im Bounty Board ab, falls ihr euch über viel zu geringe Zeiten wundert)
 Habt ihr die gewünschten Items beschafft bzw die vorgegebenen Morde verübt, müsst ihr zum Abschluss der Quest den Zettel zum Bounty Board zurückbringen und mit diesem in der Hand M2 auf den Block klicken. Der entsprechende Reward dürfte automatisch im Inventar spawnen oder gedroppt werden - findet es selbst heraus, da sind wir uns gerade nicht sicher.
+
+![Bounty Board](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/bounty_board_1.png)
+![Bounty](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/bounty_board_2.png)
