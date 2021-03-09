@@ -9,8 +9,9 @@
 - [Antique Atlas (Minimap)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Antique-Atlas-(Karte-Minimap))
 - JEI (Just Enough Items)
 - Akashic Tome (Manuals, WIKI)
+- Beastiary (Mob Wiki)
 - Bounty Board (Quests)
 - Avatar (Bending)
 - Galacticraft (Weltraum)
-- Beastiary (Mobs)
+- Tinkers Construct
 
