@@ -1,6 +1,7 @@
 **Antique Atlas**
 
 Der "Antique Atlas" ist ein Buch, welches für euch als Karte fungiert.
+
 *Dieses Buch befindet sich beim Start bereits in eurem Inventar und ist jederzeit craftbar.*
 
 ![Item](https://raw.githubusercontent.com/wolfkidsounds/Universe-Modpack/4.0.2/documentation/images/antique_atlas.png)
