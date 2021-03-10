@@ -1,5 +1,6 @@
 ## **Game Mechanics**
 - [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
+- [Nutrition](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Nutrition)
 - [Antique Atlas (Minimap)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Antique-Atlas-(Karte-Minimap))
 - [JEI (Just Enough Items)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/JEI-(Just-Enough-Items))
 - [Akashic Tome (WIKI, Manuals)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Akashic-Tome)
