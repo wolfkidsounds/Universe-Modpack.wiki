@@ -6,4 +6,5 @@
 - [Bounty Board (Quests)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Bounty-Board)
 - [Avatar Bending](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Avatar-Bending)
 - Galacticraft (Weltraum)
+- [Shader & FPS](https://github.com/wolfkidsounds/Universe-Modpack/wiki/FPS--&-SHADER)
 
