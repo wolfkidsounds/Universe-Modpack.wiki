@@ -6,4 +6,4 @@
 
 ---
 
-Getränke füllen deinen Hunger nicht wieder auf! Du musst also dafür sorgen, immer genug zu trinken und zu essen dabei zu haben. Wenn du nicht genug trinkst, nimmst du schaden.
+Speisen füllen deinen Hunger nicht wieder auf! Du musst also dafür sorgen, immer genug zu trinken und zu essen dabei zu haben. Wenn du nicht genug trinkst, nimmst du Schaden.
