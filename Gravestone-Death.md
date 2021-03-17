@@ -1,0 +1,1 @@
+Sollten die Mobs oder ein Mitspieler doch mal zu viel Schaden verursachen und du beißt in's Graß, wird ein Grabstein mit all deinen Items erstellst, der durch Draufklicken abgebaut werden kann. Dieser wird deine Items speichern, allerdings kann jeder dieses Grab abbauen, also solltest du es nach dem Tod zügig auffinden, um deine Items zurück zu erlangen. 
