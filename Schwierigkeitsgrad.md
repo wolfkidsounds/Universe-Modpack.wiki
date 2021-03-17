@@ -1,0 +1,1 @@
+Wir haben uns entschieden den Schwierigkeitsgrad des Packs gegenüber Minecraft Vanilla deutlich anzuheben. Gleichzeitig haben wir neue Mechaniken hinzugefügt, die das Kampfsystem erweitern und auch neue Mobs hinzufügen. Einige davon sind auch Endbosse, die ggf. besonderes Wissen oder ein Team zum Besiegen benötigen, dafür aber auch sehr epische und extrem seltene Items droppen!
