@@ -1,2 +1,2 @@
-**[Relases](https://github.com/wolfkidsounds/Universe-Modpack/releases)**
+**[Relases](https://github.com/wolfkidsounds/Universe-Modpack/releases)** |
 **[Issues](https://github.com/wolfkidsounds/Universe-Modpack/issues)**
