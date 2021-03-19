@@ -20,5 +20,10 @@ Wenn dies das erste Modpack ist, was du spielst, empfehlen wir auch mit einer of
 Weiter erwähnenswert für den Einstieg ist, dass wir die Tastenbelegung angepasst haben und ein Großteil der Tastatur nun unbelegt ist. Dies dient dem Zweck, dass ihr euch nach der Entscheidung für eine Mod oder eine bestimmte Auswahl an Mods selbst Tasten neu belegen könnt, da viele Mods ihre eigenen Belegungen haben wollen. Die aktuell mitgelieferte Belegung ist hier aufgelistet:
 
 Belegung (wird ergänzt)
+R= View Recipe
+U = View Usage
+Alt = Bending
+Shift = Wall Jump (Crouch)
+Strg = Sprinten
 
 Es empfiehlt sich zudem nach der eigenen Belegung eine kleine Notiz zu führen, um nicht den Überblick zu verlieren.
