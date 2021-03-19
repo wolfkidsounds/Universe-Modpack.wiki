@@ -5,7 +5,7 @@
 - [Akashic Tome (WIKI, Manuals)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Akashic-Tome)
 - [Antique Atlas (Minimap)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Antique-Atlas-(Karte-Minimap))
 ---
-*Spielmechanik**
+**Spielmechanik**
 - [Länderein & Shops](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Roleplay)
 - [Schwierigkeitsgrad](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Schwierigkeitsgrad-(Mobs,-Boss-Mobs))
 - [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
