@@ -13,4 +13,7 @@
 - [Das Universum (Galacticraft)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Explore-The-Universe-(Galacticraft,-Universe-Mod))
 - [Transportation](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Transportation-(Fortbewegung))
 - [Shader & FPS](https://github.com/wolfkidsounds/Universe-Modpack/wiki/FPS--&-SHADER)
+- Waystones
+- Land Manager
+- Vending Blocks
 
