@@ -1,4 +1,4 @@
-## **INFORMATION**
+## **[Information](https://github.com/wolfkidsounds/Universe-Modpack/wiki)**
 
 **Tutorial**
 - [JEI (Just Enough Items)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/JEI-(Just-Enough-Items))
