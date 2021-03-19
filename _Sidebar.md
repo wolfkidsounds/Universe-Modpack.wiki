@@ -8,7 +8,7 @@
 **Spielmechanik**
 - [Länderein & Shops](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Roleplay)
 - [Schwierigkeitsgrad](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Schwierigkeitsgrad-(Mobs,-Boss-Mobs))
-- [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
+- [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic-(Durst))
 - [Nutrition](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Nutrition)
 - [Death Totem](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Totem-(Death))
 - [Bounty Board (Quests)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Bounty-Board)
