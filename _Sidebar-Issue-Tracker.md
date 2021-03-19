@@ -8,7 +8,7 @@
 - [Thirst](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Thirst-Mechanic)
 - [Nutrition](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Nutrition)
 - [Bounty Board (Quests)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Bounty-Board)
-- [Death Totem)(https://github.com/wolfkidsounds/Universe-Modpack/wiki/Totem-(Death))
+- [Death Totem](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Totem-(Death))
 - [Avatar (Bending)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Avatar-Bending)
 - [Das Universum (Galacticraft)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Explore-The-Universe-(Galacticraft,-Universe-Mod))
 - [Transportation](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Transportation-(Fortbewegung))
