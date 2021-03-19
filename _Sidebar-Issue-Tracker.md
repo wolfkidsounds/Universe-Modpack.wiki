@@ -8,4 +8,6 @@
 - [Avatar Bending](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Avatar-Bending)
 - Galacticraft (Weltraum)
 - [Shader & FPS](https://github.com/wolfkidsounds/Universe-Modpack/wiki/FPS--&-SHADER)
+- [Avatar (Bending)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Avatar-Bending)
+- [Das Universum (Galacticraft)](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Explore-The-Universe-(Galacticraft,-Universe-Mod))
 
