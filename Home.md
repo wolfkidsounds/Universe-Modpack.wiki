@@ -1,10 +1,5 @@
 # **Welcome to the Universe Modpack wiki!**
 
-Dieses Wiki erklärt dir, wie die Spielmechaniken funktionieren.
-
-
----
-
 **Einstieg**
 
 Nachdem du jetzt startklar bist, um dein Strahlen mit uns zu teilen, möchte ich dir einige der wichtigsten Erweiterungen unseres Packs kurz vorstellen. 
