@@ -1,0 +1,1 @@
+Sollten die Mobs oder ein Mitspieler doch mal zu viel Schaden verursachen und du beißt in's Graß, wird ein fliegendes Totem mit all deinen Items erstellst, dass durch *Linksklick* zerstört werden kann. Dieses Totem kann allerdings von jedem abgebaut werden, du solltest also nach deinem Tod zügig aufsuchen, um deine Items zurück zu erlangen. 
