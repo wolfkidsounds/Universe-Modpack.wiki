@@ -20,5 +20,5 @@
 ---
 **Extra**
 - [Shader & FPS](https://github.com/wolfkidsounds/Universe-Modpack/wiki/FPS--&-SHADER)
-- [Administration]()
+- [Administration](https://github.com/wolfkidsounds/Universe-Modpack/wiki/Administration)
 
