@@ -12,7 +12,7 @@ Wenn du mit FPS problemen zu kämpfen hast, kannst du folgende mod installieren:
 
 ## Shader
 
-Um Shader zu installieren musst du zuerst OptiFine installieren. Anschließend kannst du dir einen Shader herunterladen.
+Um Shader zu installieren musst du zuerst OptiFine installieren. Anschließend kannst du dir einen Shader herunterladen. Bitte verwende dafür eine niedrigere OptiFine Version: [OptiFine](https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_E3.jar)
 
 Empfehlungen:
 
