@@ -28,4 +28,5 @@ Anschließend platzierst du die ".zip" in deinem "shaderpacks" Ordner und starte
 
 ---
 
-Für das verwenden von Shadern übernehmen wir keine Gewär. Falls du probleme mit Shadern hast, wende dich bitte nicht an uns!
+Für das verwenden von Shadern übernehmen wir keine Gewär. 
+Falls du probleme mit Shadern hast, wende dich bitte nicht an uns!
