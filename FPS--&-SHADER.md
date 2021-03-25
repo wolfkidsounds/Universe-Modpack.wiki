@@ -12,8 +12,7 @@ Wenn du mit FPS problemen zu kämpfen hast, kannst du folgende mod installieren:
 
 ## Shader
 
-Um Shader zu installieren musst du zuerst OptiFine installieren. Anschließend kannst du dir einen Shader herunterladen. Bitte verwende dafür eine niedrigere OptiFine Version: [OptiFine](https://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_E3.jar)
-
+Um Shader zu installieren musst du zuerst OptiFine installieren. Anschließend kannst du dir einen Shader herunterladen.
 Empfehlungen:
 
 - [BSL Shaders](https://www.curseforge.com/minecraft/customization/bsl-shaders)
@@ -26,3 +25,7 @@ Anschließend platzierst du die ".zip" in deinem "shaderpacks" Ordner und starte
 3. Klicke auf "Video Settings"
 4. Klicke auf "Shader Options"
 5. Wähle deinen Shader und warte bis Minecraft wieder geladen hat.
+
+---
+
+Für das verwenden von Shadern übernehmen wir keine Gewär. Falls du probleme mit Shadern hast, wende dich bitte nicht an uns!
