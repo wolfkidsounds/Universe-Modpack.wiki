@@ -5,6 +5,8 @@
 - ```/lm admin tool``` Gibt dem Spieler das "area tool" um bereiche fest zu legen
 - ```/lm claim``` Sendet einen "claim" request an alle op's
 
+---
+
 **Basic Commands**
 - ```/heal``` Heilt den Spieler.
 - ```/spawn```
