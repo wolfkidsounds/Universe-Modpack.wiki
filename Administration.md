@@ -12,6 +12,8 @@
 - ```/spawn```
 - ```/tp user1 user2``` Teleportiert "User1" zu "User2"
 - ```/kill @e[type=modid:entityid]``` tötet alle aufkommen einer bestimmten entity (beispiel: minecraft:creeper)
+- ```/save-all``` Speichert die Welt.
+- ```/restart``` Startet den Server neu.
 
 
 ---
