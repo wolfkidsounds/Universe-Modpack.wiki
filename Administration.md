@@ -2,7 +2,7 @@
 
 **[Land Manger](https://github.com/thebrightspark/Land-Manager/wiki/Commands)**
 - ```/lm show``` Zeigt alle Areas im umkreis
-- ```/lm admin tool``` Gibt dem Spieler das "area tool" um bereiche fest zu legen
+- ```/lm op tool``` Gibt dem Spieler das "area tool" um bereiche fest zu legen
 - ```/lm claim``` Sendet einen "claim" request an alle op's
 
 ---
